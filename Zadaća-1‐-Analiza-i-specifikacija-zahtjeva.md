@@ -10,14 +10,16 @@ Dokument je namjenjen programerima, dizajnerima i testerima koji će svoj rad te
 Struktura dokumenta temelji se na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
 
 ## 1.2 Opseg 
-Softersko rješenje naziva **TransitX** služit će za upravljanje i praćenje gradskog prijevoza grada Varaždina. Konkretnije, sustav će zaposlenicima omogućiti definiranje vozila, autobusnih stanica, voznih linija te voznih redova za svaku od tih stanica. Također će omogućavati lokaciju pojedinog autobusa u određenom trenutku te pregled svih evidentiranih podataka na jednom mjestu. Uzet će u obzir i broj putnika u pojedinom autobusu kako bi izvjestio o potencijalnom kašnjenju autobusa. 
+Softersko rješenje naziva **TransitX** služit će za upravljanje i praćenje gradskog prijevoza grada Varaždina. Poduzeće raspolaže sa ukupno 5 autobusnih linija, od kojih svaka ima minimalno 28, a maksimalno 32 stanice. Prijevoz je moguć od ponedjeljka do petka ili od ponedjeljka do subote.  
 
-Putnicima će pak omogućiti uvid u evidentirane informacije u vidu autobusnih linija te vremena polazaka i dolazaka na svaku stanicu. Dodatno, putnicima će biti omogućeno ostavljanje povratnih informacija kako bi se kontinuirano prikupljale kritike i prijedlozi, te se koristili za poboljšanje kvalitete usluge.
+Sustav će zaposlenicima omogućiti definiranje vozila, autobusnih stanica, voznih linija te voznih redova za svaku od tih stanica. Također će omogućavati lokaciju pojedinog autobusa u određenom trenutku te pregled svih evidentiranih podataka na jednom mjestu. Uzet će u obzir i broj putnika u pojedinom autobusu kako bi izvjestio o potencijalnom kašnjenju autobusa. U svakom će trenutku omogućiti ispis izvještaja o svim unesenim informacijama, tj. o autobusnim linijama, voznim redovima, vozilima itd.  
+
+Putnicima će pak omogućiti uvid u evidentirane informacije u vidu autobusnih linija te vremena polazaka i dolazaka na svaku stanicu. Sustav će također omogućiti lokaciju vozila u svakom trenutku, te onbavijestiti putnike o kašnjenju. Dodatno, putnicima će biti omogućeno ostavljanje povratnih informacija kako bi se kontinuirano prikupljale kritike i prijedlozi, te se koristili za poboljšanje kvalitete usluge.
 
 Rješenje će biti izrađeno prema zahtjevima poduzeća _Gradski prijevoz Varaždin_ te će biti realizirano za korištenje u obliku aplikacije pogodne za instalaciju na računalu i pametnom telefonu. 
 Osim za evidenciju i lakšu organiziranost i preglednost vozila i njihovih pripadajućih linija, rješenje će se koristiti i za izradu izvještaja koji će kompaniji znatno olakšati organizaciju i omogućiti poboljšanja. 
 
-Rješenje neće evidentirati izlazak putnika iz autobusa, pa će informacije o mogućem kašnjenju vozila biti definirane samo brojem ukrcanih putnika. 
+Rješenje neće moći utjecati na gužve u prometu te samim time kašnjenje autobusa. 
 
 Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog rješenja. Ono će biti ostvareno u obliku aplikacije te će kao takvo predstavljati inovativno rješenje, koje će znatno olakšati organizaciju zaposlenicima poduzeća,a putnicima pružiti sve potrebne informacije na jednom mjestu, kako bi najlakše moguće donijeli odluku o svom putovanju. 
 
@@ -32,6 +34,51 @@ Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog
 1. Dokument sa opisanim korisničkim zahtjevima 
 2. "830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: https://ieeexplore.ieee.org/document/720574
 3. Dokument _INCOSE_ smjernice za pisanje zahtjeva 
+
+## 1.5 Struktura dokumenta 
+* U **poglavlju 2** prvenstveno objašnjavamo perspektivu proizvoda, navodimo njegove funkcije, objašnjavamo karakteristike korisnika budećeg rješenja, ograničenja sustava te njegove pretpostavke i ovisnosti te njihov utjecaj na programsko rješenje.  
+* U **poglavlju 3** pobliže objašnjavamo te detaljiziramo funkcionalne zahtjeve uz aspekte poput obrazloženja koristi tog zahtjeva, načina provjere je li zahtjev uspješno realiziran, prioriteta pojedinog zahtjeva s obzirom na cijelo rješenje te izvora. 
+* U **poglavlju 4** definiramo nefunkcionalne zahtjeve za programsko rješenje koji će omogućiti još dublju detaljizaciju te prilagođenost korisniku.
+* U **poglavlju 5** prikazane su skice zaslona koje su trenutna vizualizacija TransitX.
+* U **poglavlju 6** prikazan je navigacijski dijagram za TransitX na temelju skica zaslona.
+
+# 2. Općeniti opis 
+## 2.1 Perspektiva proizvoda 
+TransitX je novo i u potpunosti samostalno softversko rješenje koje nije dio nikakvog drugog većeg sustava. U trenutnoj verziji postoji interakcija sa već postojećom bazom podataka sa informacijama o voznim linijama, voznim redovima, stanicama te vremenima dolaska. Sustav ne koristi izravno hardver i komunikacijske tehnologije. 
+
+## 2.2 Funkcije proizvoda 
+
+* **Prijava** 
+
+Kako bi se osigurala zaštita podataka poduzeća i spriječila njihova zloupotreba, sustav omogućuje prijavu zaposlenicima poduzeća. Za mogućnost manipulacije podacima potrebno je unjeti korisničko ime i lozinku zaposlenika. 
+* **Evidencija vozila**
+
+Zaposlenici imaju mogućnost evidencije svakog vozila u voznom parku poduzeća. Ti se podaci kasnije koriste za izradu voznih linija
+* **Evidencija autobusnih stanica**
+
+Zaposlenici imaju mogućnost unošenja svih autobusnih stanica na kojima vozila pristaju. Ti se podaci kasnije koriste za izradu voznih linija 
+* **Evidencija voznih linija** 
+
+Zaposlenici imaju mogućnost kreiranja i unosa voznih linija, koristeći informacije o vozilima unutar voznog parka te o autobusnim stanicama. 
+* **Evidencija voznog reda**
+
+Zaposlenici imaju mogućnost za konkretne vozne linije odrediti točan vozni red s vremenima dolaska vozila. 
+* **Lociranje vozila**
+
+Zaposlenici imaju mogućnost lociranja konkretnog vozila minimalno na razini stanice, dakle mogu odrediti na kojoj se stanici autobus posljednje nalazio. Ukoliko je broj ukrcanih putnika veći od 30, sustav će obavijestiti o potencijalnom kašnjenju. 
+* **Izvještaj informacija o voznom parku, stanicama, linijama i voznom redu** 
+
+Za veću produktivnost sastanaka, sustav će omogućiti ispis izvještaja s informacijama o voznom parku, stanicama, voznim linijama te voznom redu. Te će im informacije u budućnosti omogućiti bolju organizaciju te optimizaciju poslovanja. 
+* **Pregled autobusnih linija i njihovih voznih redova**
+
+Putnicima će sustav omogućiti uvid u sve autobusne linije, vozni red za svaku od njih, autobusne stanice te vremena u kojima će autobusi na njih pristizati. 
+
+* **Komentari**
+
+Putnici će moći u bilo kojem trenutku ostaviti svoj komentar, kritiku ili bilo kakvu povratnu informaciju o uslugama gradskog prijevoza radi poboljšanja kvalitete usluge. 
+
+
+
 
 
  
