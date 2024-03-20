@@ -97,8 +97,8 @@ Sustav će također koristiti i putnici, čija informatička pismenost može var
 S obzirom da **TransitX** koristi strogo povjerljive podatke poduzeća, potrebno je osigurati da samo zaposlenici imaju mogućnost prijave u sustav. Daljnja ograničenja u vidu problemske domene aplikacije ne postoje. Jedina interakcija s drugim sustavima jest ona s čitačem karata, ali ona je direktna i ne predstavlja prepreku u razvoju softverskog rješenja. Hardverske karakteristike današnjih mobilnih uređaja i osobnih računala su u potpunosti zadovoljavajuće za rad sa softverom. 
 Značajno ograničenje može predstavljati jedino spoj aplikacije s čitačem karata putem GPRS/3G/4G/5G mreže u vidu ovisnosti o pokrivenosti mrežom, međutim, korištenjem više različitih mrežnih pristupa (npr. kombinacija Wi-Fi, mobilne mreže i lokalne mreže), moguće je osigurati kontinuiranu povezivost čitača karata s aplikacijom čak i u slučaju problema s jednim od pristupa.
 
-
-
+## 2.5. Pretpostavke i ovisnosti 
+Sustav je podložan nekim promjenama, ali one ne bi trebale kompromizirati samo rješenje. Kako se potrebe putnika mijenjaju, može se pojaviti potreba za prilagodbom postojećih linija, dodavanjem novih ruta ili promjenom voznih redova. Softversko rješenje trebalo bi omogućiti lako ažuriranje informacija o rutama i voznom redu. Također, pojava novih tehnologija ili promjene u postojećim tehnologijama  mogu zahtijevati ažuriranje softverskog rješenja kako bi se iskoristile nove mogućnosti ili poboljšala učinkovitost. Posljednji faktor su potencijalne promjene u zakonodavstvu ili propisima koji se odnose na gradski prijevoz. 
 
 
 
