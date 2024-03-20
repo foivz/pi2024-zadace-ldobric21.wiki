@@ -48,32 +48,31 @@ TransitX je novo i u potpunosti samostalno softversko rješenje koje nije dio ni
 
 ## 2.2 Funkcije proizvoda 
 
-* **Prijava** 
+***Prijava** 
 
 Kako bi se osigurala zaštita podataka poduzeća i spriječila njihova zloupotreba, sustav omogućuje prijavu zaposlenicima poduzeća. Za mogućnost manipulacije podacima potrebno je unjeti korisničko ime i lozinku zaposlenika. 
-* **Evidencija vozila**
+***Evidencija vozila**
 
-Zaposlenici imaju mogućnost evidencije svakog vozila u voznom parku poduzeća. Ti se podaci kasnije koriste za izradu voznih linija
-* **Evidencija autobusnih stanica**
+Zaposlenici imaju mogućnost evidencije svakog vozila u voznom parku poduzeća, uključujući podatke o registraciji vozila, njegovog kapaciteta te datuma posljednjeg servisa. 
+***Evidencija autobusnih stanica**
 
-Zaposlenici imaju mogućnost unošenja svih autobusnih stanica na kojima vozila pristaju. Ti se podaci kasnije koriste za izradu voznih linija 
-* **Evidencija voznih linija** 
+Zaposlenici imaju mogućnost unošenja svih autobusnih stanica na kojima vozila pristaju, uključujući podatke o adresi, nazivu te mogućnosti ili nemogućnosti kupovine karte na toj stanici.  
+***Evidencija voznih linija** 
 
-Zaposlenici imaju mogućnost kreiranja i unosa voznih linija, koristeći informacije o vozilima unutar voznog parka te o autobusnim stanicama. 
-* **Evidencija voznog reda**
+Zaposlenici imaju mogućnost kreiranja i unosa voznih linija, uključujući i vozilo koje će voziti tom rutom, te polazište, stajališta te odredište. 
+***Evidencija voznog reda**
 
-Zaposlenici imaju mogućnost za konkretne vozne linije odrediti točan vozni red s vremenima dolaska vozila. 
-* **Lociranje vozila**
+Zaposlenici imaju mogućnost za konkretne vozne linije odrediti točan vozni red s vremenima polazišta na svakoj adresi. 
+***Lociranje vozila**
 
-Zaposlenici imaju mogućnost lociranja konkretnog vozila minimalno na razini stanice, dakle mogu odrediti na kojoj se stanici autobus posljednje nalazio. Ukoliko je broj ukrcanih putnika veći od 30, sustav će obavijestiti o potencijalnom kašnjenju. 
-* **Izvještaj informacija o voznom parku, stanicama, linijama i voznom redu** 
+Zaposlenici imaju mogućnost lociranja konkretnog vozila minimalno na razini stanice, dakle mogu odrediti na kojoj se stanici autobus posljednje nalazio. Budući da broj putnika može utjecati na kašnjenje prijevoza, sustav će obavijestiti korisnika o kašnjenju ukoliko je broj ukrcanih putnika, tj. kupljenih karata veći od 30. 
+***Izvještaj informacija o voznom parku, stanicama, linijama i voznom redu** 
 
 Za veću produktivnost sastanaka, sustav će omogućiti ispis izvještaja s informacijama o voznom parku, stanicama, voznim linijama te voznom redu. Te će im informacije u budućnosti omogućiti bolju organizaciju te optimizaciju poslovanja. 
-* **Pregled autobusnih linija i njihovih voznih redova**
+***Pregled autobusnih linija i njihovih voznih redova**
 
-Putnicima će sustav omogućiti uvid u sve autobusne linije, vozni red za svaku od njih, autobusne stanice te vremena u kojima će autobusi na njih pristizati. 
-
-* **Komentari**
+Putnicima će sustav omogućiti uvid u sve autobusne linije, vozni red za svaku od njih, autobusne stanice te vremena u kojima će autobusi na njih pristizati. Na taj će način svi korisnici u bilo koje vrijeme moći dobiti konkretan uvid u bilo koju informaciju koja ih zanima. 
+***Komentari**
 
 Putnici će moći u bilo kojem trenutku ostaviti svoj komentar, kritiku ili bilo kakvu povratnu informaciju o uslugama gradskog prijevoza radi poboljšanja kvalitete usluge. 
 
