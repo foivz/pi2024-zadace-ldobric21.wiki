@@ -44,7 +44,7 @@ Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog
 
 # 2. Općeniti opis 
 ## 2.1 Perspektiva proizvoda 
-TransitX je novo i u potpunosti samostalno softversko rješenje koje nije dio nikakvog drugog većeg sustava. U trenutnoj verziji postoji interakcija sa već postojećom bazom podataka sa informacijama o voznim linijama, voznim redovima, stanicama te vremenima dolaska. Sustav ne koristi izravno hardver i komunikacijske tehnologije. 
+TransitX je novo i u potpunosti samostalno softversko rješenje koje nije dio nikakvog drugog većeg sustava. U trenutnoj verziji postoji interakcija sa već postojećom bazom podataka sa informacijama o voznim linijama, voznim redovima, stanicama te vremenima dolaska. Sustav je povezan jedino sa čitačem koji se nalazi na ulazu u autobus, te daje informacije o broju očitanih karata. Čitač karata je opremljen SIM karticom i koristi mobilnu mrežu (GPRS, 3G, 4G ili 5G) za slanje informacija o broju očitanih karata izravno aplikaciji putem interneta.
 
 ## 2.2 Funkcije proizvoda 
 
@@ -67,6 +67,11 @@ Zaposlenici imaju mogućnost kreiranja i unosa voznih linija, uključujući i vo
 ***Evidencija voznog reda**
 
 Zaposlenici imaju mogućnost za konkretne vozne linije odrediti točan vozni red s vremenima polazišta na svakoj adresi. 
+
+***Karte**
+
+Zaposlenici imaju mogućnost uvida u broj kupljenih karata za svaku liniju u određeno vrijeme. Sustav je povezan sa čitačem koji se nalazi na ulazu u autobus, te daje informacije o broju očitanih karata. Čitač karata je opremljen SIM karticom i koristi mobilnu mrežu (GPRS, 3G, 4G ili 5G) za slanje informacija o broju očitanih karata izravno aplikaciji putem interneta.
+
 
 ***Lociranje vozila**
 
