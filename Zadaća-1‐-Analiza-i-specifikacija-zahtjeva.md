@@ -2,14 +2,14 @@
 Sustav upravljanja gradskim prijevozom putnika 
 
 # 1. Uvod 
-## 1.1 Svrha 
+## 1.1. Svrha 
  Dokument predstavlja specifikaciju softverskih zahtjeva za softver namjenjen upravljanju gradskim prijevozom grada Varaždina. Specifikacija zahtjeva temeljena je na dokumentu _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika_, a predstavlja zahtjeve za aplikaciju od strane poduzeća _Gradski autobusi Varaždin_. 
 
 Dokument je namjenjen programerima, dizajnerima i testerima koji će svoj rad temeljiti na njegovim specifikacijama te samom poduzeću koje će ga koristiti za validaciju. Ovaj dokument služi ujedno kao vrsta ugovora i komunikacije između izvršitelja i naručitelja. 
 
 Struktura dokumenta temelji se na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications.
 
-## 1.2 Opseg 
+## 1.2. Opseg 
 Softersko rješenje naziva **TransitX** služit će za upravljanje i praćenje gradskog prijevoza grada Varaždina. Poduzeće raspolaže sa ukupno 5 autobusnih linija, od kojih svaka ima minimalno 28, a maksimalno 32 stanice. Prijevoz je moguć od ponedjeljka do petka ili od ponedjeljka do subote.  
 
 Sustav će zaposlenicima omogućiti definiranje vozila, autobusnih stanica, voznih linija te voznih redova za svaku od tih stanica. Također će omogućavati lokaciju pojedinog autobusa u određenom trenutku te pregled svih evidentiranih podataka na jednom mjestu. Uzet će u obzir i broj putnika u pojedinom autobusu kako bi izvjestio o potencijalnom kašnjenju autobusa. U svakom će trenutku omogućiti ispis izvještaja o svim unesenim informacijama, tj. o autobusnim linijama, voznim redovima, vozilima itd.  
@@ -23,19 +23,19 @@ Rješenje neće moći utjecati na gužve u prometu te samim time kašnjenje auto
 
 Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog rješenja. Ono će biti ostvareno u obliku aplikacije te će kao takvo predstavljati inovativno rješenje, koje će znatno olakšati organizaciju zaposlenicima poduzeća,a putnicima pružiti sve potrebne informacije na jednom mjestu, kako bi najlakše moguće donijeli odluku o svom putovanju. 
 
-## 1.3 Definicije, akronimi i skraćenice 
+## 1.3. Definicije, akronimi i skraćenice 
 * **Vozni park**- skup vozila koja su u vlasništvu ili pod kontrolom određene organizacije, poduzeća ili institucije. To može uključivati ​​automobile, kamione, autobuse ili bilo koja druga vozila koja se koriste u svrhu prijevoza 
 * **Autobusna stanica**- infrastrukturni objekt ili prostor namijenjen kao terminal za dolazak, odlazak i presijecanje autobuskih linija. To je mjesto gdje autobusi staju kako bi ukrcali ili iskrcali putnike, te često pružaju usluge kao što su prodaja karata, informacije o putovanju, čekaonice i druge pogodnosti za putnike
 * **Vozna linija**- ruta kojom se kreću vozila javnog prijevoza, kao što su autobusi, tramvaji, vlakovi ili metroi, s ciljem prijevoza putnika od jedne točke do druge. Ova ruta obično ima određene stanice ili točke na kojima putnici mogu ući ili izaći iz vozila. Vozne linije su numerirane ili imaju nazive kako bi se olakšalo identificiranje i korištenje od strane putnika
 * **Vozni red**- raspored koji detaljno opisuje vremenski raspored polazaka i dolazaka vozila javnog prijevoza na određenoj ruti ili liniji. U voznom redu su navedeni sati polazaka i dolazaka na svakoj stanici duž rute, kao i informacije o frekvenciji vožnje, vremenu putovanja i mogućim promjenama u rasporedu.
 * **Čitač**-  uređaji ili sistem koji se koristi za čitanje i interpretaciju informacija sa određenih medija ili kartica
 
-## 1.4 Reference 
+## 1.4. Reference 
 1. Dokument sa opisanim korisničkim zahtjevima 
 2. "830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: https://ieeexplore.ieee.org/document/720574
 3. Dokument _INCOSE_ smjernice za pisanje zahtjeva 
 
-## 1.5 Struktura dokumenta 
+## 1.5. Struktura dokumenta 
 * U **poglavlju 2** prvenstveno objašnjavamo perspektivu proizvoda, navodimo njegove funkcije, objašnjavamo karakteristike korisnika budećeg rješenja, ograničenja sustava te njegove pretpostavke i ovisnosti te njihov utjecaj na programsko rješenje.  
 * U **poglavlju 3** pobliže objašnjavamo te detaljiziramo funkcionalne zahtjeve uz aspekte poput obrazloženja koristi tog zahtjeva, načina provjere je li zahtjev uspješno realiziran, prioriteta pojedinog zahtjeva s obzirom na cijelo rješenje te izvora. 
 * U **poglavlju 4** definiramo nefunkcionalne zahtjeve za programsko rješenje koji će omogućiti još dublju detaljizaciju te prilagođenost korisniku.
@@ -43,10 +43,10 @@ Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog
 * U **poglavlju 6** prikazan je navigacijski dijagram za TransitX na temelju skica zaslona.
 
 # 2. Općeniti opis 
-## 2.1 Perspektiva proizvoda 
+## 2.1. Perspektiva proizvoda 
 TransitX je novo i u potpunosti samostalno softversko rješenje koje nije dio nikakvog drugog većeg sustava. U trenutnoj verziji postoji interakcija sa već postojećom bazom podataka sa informacijama o voznim linijama, voznim redovima, stanicama te vremenima dolaska. Sustav je povezan jedino sa čitačem koji se nalazi na ulazu u autobus, te daje informacije o broju očitanih karata. Čitač karata je opremljen SIM karticom i koristi mobilnu mrežu (GPRS, 3G, 4G ili 5G) za slanje informacija o broju očitanih karata izravno aplikaciji putem interneta.
 
-## 2.2 Funkcije proizvoda 
+## 2.2. Funkcije proizvoda 
 
 ***Prijava** 
 
@@ -88,6 +88,15 @@ Putnicima će sustav omogućiti uvid u sve autobusne linije, vozni red za svaku 
 ***Komentari**
 
 Putnici će moći u bilo kojem trenutku ostaviti svoj komentar, kritiku ili bilo kakvu povratnu informaciju o uslugama gradskog prijevoza radi poboljšanja kvalitete usluge. 
+
+## 2.3. Karakteristike korisnika 
+Korisnici sustava TransitX su zaposlenici _Gradskog prijevoza Varaždin_. Oni su kao dio obuke pri zaposlenju, prošli i evaluaciju informatičke pismenosti te su dovoljno stručni za korištenje svih funkcionalnosti aplikacije. Zaposlenici će sustav koristiti svakodnevno te će se od njih svaki puta tražiti prijava. Zaposlenici posjeduju maksimalnu razinu dozvola u aplikaciji. 
+Sustav će također koristiti i putnici, čija informatička pismenost može varirati od vrlo niske do vrlo visoke razine. S obzirom na intuitivnost i jednostavnost aplikacije, smatra se da će svi putnici biti u mogućnosti koristiti aplikaciju. Od putnika se neće tražiti prijava za korištenje sustava. 
+
+## 2.4. Ograničenja 
+S obzirom da **TransitX** koristi strogo povjerljive podatke poduzeća, potrebno je osigurati da samo zaposlenici imaju mogućnost prijave u sustav. Daljnja ograničenja u vidu problemske domene aplikacije ne postoje. Jedina interakcija s drugim sustavima jest ona s čitačem karata, ali ona je direktna i ne predstavlja prepreku u razvoju softverskog rješenja. Hardverske karakteristike današnjih mobilnih uređaja i osobnih računala su u potpunosti zadovoljavajuće za rad sa softverom. 
+Značajno ograničenje može predstavljati jedino spoj aplikacije s čitačem karata putem GPRS/3G/4G/5G mreže u vidu ovisnosti o pokrivenosti mrežom, međutim, korištenjem više različitih mrežnih pristupa (npr. kombinacija Wi-Fi, mobilne mreže i lokalne mreže), moguće je osigurati kontinuiranu povezivost čitača karata s aplikacijom čak i u slučaju problema s jednim od pristupa.
+
 
 
 
