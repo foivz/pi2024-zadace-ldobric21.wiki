@@ -100,6 +100,102 @@ Značajno ograničenje može predstavljati jedino spoj aplikacije s čitačem ka
 ## 2.5. Pretpostavke i ovisnosti 
 Sustav je podložan nekim promjenama, ali one ne bi trebale kompromizirati samo rješenje. Kako se potrebe putnika mijenjaju, može se pojaviti potreba za prilagodbom postojećih linija, dodavanjem novih ruta ili promjenom voznih redova. Softversko rješenje trebalo bi omogućiti lako ažuriranje informacija o rutama i voznom redu. Također, pojava novih tehnologija ili promjene u postojećim tehnologijama  mogu zahtijevati ažuriranje softverskog rješenja kako bi se iskoristile nove mogućnosti ili poboljšala učinkovitost. Posljednji faktor su potencijalne promjene u zakonodavstvu ili propisima koji se odnose na gradski prijevoz. 
 
+# 3. Funkcionalni zahtjevi 
+## 3.1. Funkcionalni zahtjev 1
+| **Identifikator** | **FZ-1** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti prijavu zaposlenika. |
+| **Obrazloženje** | S obzirom da zaposlenici poduzeća sami evidentiraju vozila u voznom parku, autobusne stanice, vozne linije kojima će se kretati te sam vozni red te da se radi o strogo povjerljivim podacima, sustav će samo zaposlenicima omogućiti prijavu. Ovime se osigurava da se podaci u TransitX ne mogu mijenjati od strane putnika ili bilo koje treće osobe. Za prijavu u TransitX potrebno je da svaki zaposlenik najprije kreira vlastiti korisnički račun s jedinstvenim korisničkim imenom i lozinko, koji će biti unaprijed definirani. Na taj će se način moći evidentirati točno koji je zaposlenik unio koju informaciju u sustav. Prijava u sustav vrši se na početku radnog dana te se nije potrebno prijavljivati za vrijeme trajanja 8-satne smjene. |
+|**Način provjere**| Ukoliko zaposlenik unese ispravne podatke za prijavu, koji su mu unaprijed definirani i dani na upotrebu, moći će koristiti sustav i sve njegove funkcionalnosti. U slučaju pogrešnog unosa korisničkog imena ili lozinke sustav ispisuje poruku "Pogrešno korisničko ime ili lozinka. Pokušajte ponovno." te će omogućiti ponovni unos podataka. |
+|**Prioritet [1-5]**| 1 |
+|**Izvor**|Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_
+
+## 3.2. Funkcionalni zahtjev 2 
+| **Identifikator** | **FZ-2** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti evidenciju vozila. |
+| **Obrazloženje** | Svaki zaposlenik poduzeća ima mogućnost evidencije vozila voznog parka poduzeća. Zaposlenik tada najprije unosi broj vozila, koji će se koristiti i u funkcionalnostima izrade voznih linija i voznih redova. Zatim unosi registraciju vozila te njegov kapacitet, koji je u svakom vozilu ograničen s maksimalno 30 dostupnih mjesta za male autobuse i 50 za velike. Budući da poduzeće posluje u nepredvidivim i opasnim okolnostima, potrebno je i obavezno unijeti datum i godinu posljednjeg servisa vozila, kako bi se zaštitilo poduzeće u slučaju nezgoda, nesreća ili povreda na radu. Taj datum ne smije prelaziti 6 mjeseci od trenutnog datuma. |
+|**Način provjere**| Ukoliko su broj vozila, registracija vozila, kapacitet vozila i datum posljednjeg servisa ispravni, sustav omogućuje spremanje vozila te se ono upisuje u bazu podataka poduzeća. Ukoliko je za kapacitet vozila unesena brojka manja od 30 ili veća od 50, sustav ispisuje poruku "Greška. Molimo ponovno provjerite kapacitet vozila.". Također, ukoliko je za posljednji servis vozila odabran datum stariji od 6 mjeseci, sustav neće dopustiti evidenciju vozila. Pri samom uvozu u bazu podataka sustava provjerava se jesu li sva obavezna polja ispunjena te jesu li upisana u ispravnom formatu. |
+|**Prioritet [1-5]**| 1 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.3. Funkcionalni zahtjev 3
+| **Identifikator** | **FZ-3** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti evidenciju autobusne stanice. |
+| **Obrazloženje** | Svaki zaposlenik poduzeća ima mogućnost evidencije autobusne stanice na kojoj vozila mogu pristajati. Potrebno je najprije unijeti identifikator autobusne stanice, kako bi se kasnije mogla pratiti analitika svake stanice zasebno. Zatim je potrebno upisati adresu same stanice te dodatan opis lokacije, ukoliko takav postoji. Budući da je naručitelj zatražio mogućnost kupovine karata preko kioska na stanicama, potrebno je unijeti informaciju o mogućnosti kupovine karata na toj konkretnoj stanici. Ta će informacija ovisiti o mogućnostima same stanice, tj. o njenoj infrastrukturi, veličini i važnosti. |
+|**Način provjere**| Nova evidentirana stanica provjerava se pri uvozu u bazu podataka sustava. Provjera se je li adresa točna i postojeća, jesu li sva obavezna polja ispunjena, te jesu li upisana u pravilnom formatu. | 
+|**Prioritet [1-5]**| 1 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.4. Funkcionalni zahtjev 4 
+| **Identifikator** | **FZ-4** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti evidenciju vozne linije. |
+| **Obrazloženje** | Obzirom da poduzeće samo kreira vozne linije, potrebno je moći iste evidentirati. Potrebno je liniji dodjeliti identifikator, kako bi se podaci o njoj kasnije mogli koristiti u izvještajima. Zatim je potrebno unijeti vozilo koje će obavljati vožnju tom linijom. Na kraju se unose sve stanice na kojima će autobus pristajati, od kojih sve stanice moraju biti evidentirane u sustavu. |
+|**Način provjere**| Upisom ispravnih podataka, spremanje linije je omogućeno. Ukoliko je unesena nepostojeća stanica, tj. stanica koja nije evidentirana, sistem javlja grešku te nije moguće evidentirati voznu liniju.Pri samom uvozu u bazu podataka sustava provjerava se jesu li sva obavezna polja ispunjena te jesu li upisana u ispravnom formatu. |
+|**Prioritet [1-5]**| 1 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.5. Funkcionalni zahtjev 5 
+| **Identifikator** | **FZ-5** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti evidenciju voznog reda. |
+| **Obrazloženje** | Za uspješno funkcioniranje poduzeća potrebno je izraditi vozni red za svaku od linija. Zaposlenik pri tome unosi broj linije, tj. njen identifikator, te zatim redom ispunjava termine u kojima će autobus pristizati na svaku od stanica koja je definirana određenom linijom. S obzirom da su linije već prethodno evidentirane, nije potrebno ponovno unositi adrese stanica. |
+|**Način provjere**| Upisom ispravnih podataka, spremanje voznog reda je omogućeno. Ukoliko je unesena nepostojeća vozna linija, tj. vozna linija koja nije evidentirana, sistem javlja grešku te nije moguće evidentirati vozni red. Pri samom uvozu u bazu podataka sustava provjerava se jesu li sva obavezna polja ispunjena te jesu li upisana u ispravnom formatu. |
+|**Prioritet [1-5]**| 1 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.6. Funkcionalni zahtjev 6 
+| **Identifikator** | **FZ-6** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti uvid u broj kupljenih karata. |
+| **Obrazloženje** | Zaposlenici mogu u svakom trenutku u aplikaciji vidjeti broj kupljenih karata za svaku od linija toga dana. Čitač u autobusu je povezan sa aplikacijom te šalje izravno informaciju svaki put kad je karta očitana. Funkcionalnost je primarno namjenjena za tjedne, mjesečne i godišnje izvještaje kako bi se optimiziralo poslovanje, ali je važna i za obavještavanje putnika o mogućem kašnjenju vozila.|
+|**Način provjere**| Ulaskom u funkcionalnost "Karte" upisuje se linija za koju se želi saznati broj kupljenih karata. Ukoliko zaposlenik unese liniju koja nije evidentirana u sustavu, sustav izbacuje poruku: "Greška. Molimo ponovno unesite voznu liniju."  |
+|**Prioritet [1-5]**| 2 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.7. Funkcionalni zahtjev 7 
+| **Identifikator** | **FZ-7** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti pregled voznih redova za svaku od voznih linija. |
+| **Obrazloženje** | Poduzeću je iznimno važno da putnici mogu u svakom trenutku vidjeti informacije o voznim linijama te voznim redovima s vremenima polaska za svaku od njih. Korisnik dobiva sve informacije na jednom mjestu te na temelju toga može odlučiti kjojom će linijom i sa koje stanice obaviti prijevoz.|
+|**Način provjere**|  Funkcionalnost se provjerava jednostavnim klikom na ikonu te ona nema nikakvih kontraindikacija.|
+|**Prioritet [1-5]**| 2 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.8. Funkcionalni zahtjev 8 
+| **Identifikator** | **FZ-8** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti generiranje mjesečnog statičkog izvješća. |
+| **Obrazloženje** | Zaposlenici će za potrebe sastanaka koristiti izvješća kojima mogu pristupiti putem ove funkcionalnosti. Sustav će na tjednoj, mjesečnoj i godišnjoj razini generirati izvješća o broju kupljenih karata za svaku od linija. Potrebno je označiti željenu liniju ili više njih te vremenski raspon za koji će željeno izvješće biti generirano. Također će generirati broj kašnjenja za istu. Takvo će izvješće biti moguće ispisati ili spremiti u .pdf obliku. za daljnje korištenje. |
+|**Način provjere**| Ukoliko je odabrana barem jedna autobusna linija, sustav će uspješno kreirati izvješće u obliku grafa, sa točnim numeričkim podacima.|
+|**Prioritet [1-5]**| 2 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.9. Funkcionalni zahtjev 9 
+| **Identifikator** | **FZ-9** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će omogućiti lokaciju vozila na razini stanice.  |
+| **Obrazloženje** | Korisnik odabire liniju koju želi locirati. Sistem povlači trenutno vrijeme te na temelju toga predviđa na kojoj se relaciji vozilo trenutno nalazi. Ta je funkcionalnost povezana sa brojem karata te u slučaju da je broj kupljenih karata za tu liniju veći od 30, obavještava korisnika o potencijalnom kašnjenju vozila. |
+|**Način provjere**| Ukoliko je za vrijeme radnog vremena poduzeća odabrana postojeća linija, ispisat će se lokacija vozila. Ukoliko autobusi više ne voze, ili je neradni dan, sustav ispisuje poruku: "Žao nam je, prijevoz trenutno nije dostupan."  |
+|**Prioritet [1-5]**| 3 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+## 3.10. Funkcionalni zahtjev 10 
+| **Identifikator** | **FZ-10** |
+| :--- | :--- |
+| **Zahtjev** | Sustav će korisnicima omogućiti ostavljanje komentara.  |
+| **Obrazloženje** | Korisnici mogu u bilo kojem trenutku u aplikaciji ostaviti vlastiti komentar, pohvalu, kritiku ili opasku vezanu uz uslugu, prijevoz, kašnjenja i slično. Ti su podaci vidljivi zaposlenicima te se mogu koristiti za optimizaciju poslovanja. Komentar može biti do 2500 znakova. |
+|**Način provjere**| Pri uvozu u bazu podataka sustava provjerava se je li polje ispunjeno u traženom formatu te prekoračuje li dozvoljeni broj znakova. |
+|**Prioritet [1-5]**| 4 |
+|**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+
+
+
+
+
+
 
 
  
