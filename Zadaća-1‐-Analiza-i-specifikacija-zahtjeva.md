@@ -208,6 +208,24 @@ Zatim će se realizirati zahtjevi sa prioritetima 2:
 Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kritične važnosti za funkcioniranje softverskog rješenja: 
 * **FZ-10** Sustav će putnicima omogućiti ostavljanje komentara
 
+# 4. Nefunkcionalni zahtjevi 
+## 4.1. Izgled softvera 
+**NFZ01** - Softversko će rješenje biti jednostavno i intunitivno za korištenje, budući da je raspon godina njegovih korisnika vrlo širok. Softversko će rješenje imati formalan stil sa primarno neutralnim bojama, sa naglašenim važnijim sekcijama. Svi će zasloni unutar softvera biti ujednačeni i skladno povezani te će velika važnost biti pridata konzistentnosti boja, naslova, fontova i stilovima gumbova. 
+
+## 4.2. Upotrebljivost softvera 
+**NFZ02** - Sustav će omogućiti prilagodbu korisnicima svih dobnih skupina i nacionalnosti, uz mogućnosti podešavanja jezika, veličine teksta te odabira tamnog načina. 
+
+## 4.3. Performanse softvera 
+**NFZ03** - Sustav će biti upotrebljiv 24 sata dnevno, 365 dana u godini. Međutim, funkcionalost lociranja vozila i provjere karata bit će dostupna samo za vrijeme radnog vremena poduzeća. 
+
+## 4.4 Izvođenje softvera i okruženje 
+**NF04** - Sustav će raditi na svim računalima s instaliranim Windows 10 ili novijim operacijskim sustavima, na svim macOS računalima te na svim Android, iOS te HarmonyOS mobilnim uređajima. 
+
+## 4.5. Sigurnost i privatnost 
+**NF05** - Sustav će upotrebljavati korisničke podatke sukladno najnovijim GDPR odredbama. 
+
+
+
 
 
 
