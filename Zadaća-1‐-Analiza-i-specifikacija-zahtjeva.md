@@ -227,11 +227,12 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 # 5. Skice zaslona 
 
 ## 5.1. Prijava korisnika 
+
 ![Prijava](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/b5f306c9-ad69-4770-8681-f8d07fa6ef77)
 
+## 5.2. Evidencija vozila
 
-
-
+![Component 1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/2591f447-61c7-4570-a50a-956a8281ab2f)
 
 
 
