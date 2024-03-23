@@ -224,6 +224,13 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 ## 4.5. Sigurnost i privatnost 
 **NF05** - Sustav će upotrebljavati korisničke podatke sukladno najnovijim GDPR odredbama. 
 
+# 5. Skice zaslona 
+
+## 5.1. Prijava korisnika 
+![Prijava](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/b5f306c9-ad69-4770-8681-f8d07fa6ef77)
+
+
+
 
 
 
