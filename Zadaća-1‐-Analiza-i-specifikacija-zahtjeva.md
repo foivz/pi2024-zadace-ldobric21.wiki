@@ -251,6 +251,13 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Nova linija](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/a1d58b41-8102-483c-b63f-f4108a8aeb15)
 
+## 5.6. Evidencija voznog reda 
+
+![Vozni red](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/43976ee4-1d64-4a0e-a762-03ac3e5749ff)
+
+
+
+
 
 
 
