@@ -240,7 +240,8 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ## 5.3. Evidencija vozila
 
-![Component 1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/2591f447-61c7-4570-a50a-956a8281ab2f)
+![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ed1db290-77bb-4307-8a9b-79dfd7a429f3)
+
 
 ## 5.4. Evidencija autobusne stanice 
 
