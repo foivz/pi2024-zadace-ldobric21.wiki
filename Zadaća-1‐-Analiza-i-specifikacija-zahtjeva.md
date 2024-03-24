@@ -232,7 +232,7 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ## 5.2. Prijava korisnika 
 
-![Prijava](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/b5f306c9-ad69-4770-8681-f8d07fa6ef77)
+![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5e476c00-09e7-4e9e-9f7f-94946e2c7a6b)
 
 ## 5.3. Izbornik prijavljenog korisnika 
 
