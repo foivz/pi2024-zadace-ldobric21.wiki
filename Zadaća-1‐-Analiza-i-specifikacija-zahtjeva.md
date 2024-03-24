@@ -243,9 +243,10 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 ![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ed1db290-77bb-4307-8a9b-79dfd7a429f3)
 
 
-## 5.4. Evidencija autobusne stanice 
+## 5.4. Evidencija autobusne stanice
 
-![Nova stanica](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/4ca359aa-577c-4abd-a207-e965132b173e)
+![Zaslon 3](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/9491284a-b6d5-48a8-afda-b390c620c427)
+
 
 ## 5.5. Evidencija vozne linije 
 
