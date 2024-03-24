@@ -40,7 +40,6 @@ Softversko rješenje je u potpunosti novo, dakle radi se o prvoj verziji ovakvog
 * U **poglavlju 3** pobliže objašnjavamo te detaljiziramo funkcionalne zahtjeve uz aspekte poput obrazloženja koristi tog zahtjeva, načina provjere je li zahtjev uspješno realiziran, prioriteta pojedinog zahtjeva s obzirom na cijelo rješenje te izvora. 
 * U **poglavlju 4** definiramo nefunkcionalne zahtjeve za programsko rješenje koji će omogućiti još dublju detaljizaciju te prilagođenost korisniku.
 * U **poglavlju 5** prikazane su skice zaslona koje su trenutna vizualizacija TransitX.
-* U **poglavlju 6** prikazan je navigacijski dijagram za TransitX na temelju skica zaslona.
 
 # 2. Općeniti opis 
 ## 2.1. Perspektiva proizvoda 
