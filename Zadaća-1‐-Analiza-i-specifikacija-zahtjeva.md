@@ -69,12 +69,12 @@ Zaposlenici imaju mogućnost za konkretne vozne linije odrediti točan vozni red
 
 ***Karte**
 
-Zaposlenici imaju mogućnost uvida u broj kupljenih karata za svaku liniju u određeno vrijeme. Sustav je povezan sa čitačem koji se nalazi na ulazu u autobus, te daje informacije o broju očitanih karata. Čitač karata je opremljen SIM karticom i koristi mobilnu mrežu (GPRS, 3G, 4G ili 5G) za slanje informacija o broju očitanih karata izravno aplikaciji putem interneta.
+Zaposlenici i putnici imaju mogućnost uvida u broj kupljenih karata za svaku liniju u određeno vrijeme. Sustav je povezan sa čitačem koji se nalazi na ulazu u autobus, te daje informacije o broju očitanih karata. Čitač karata je opremljen SIM karticom i koristi mobilnu mrežu (GPRS, 3G, 4G ili 5G) za slanje informacija o broju očitanih karata izravno aplikaciji putem interneta.
 
 
 ***Lociranje vozila**
 
-Zaposlenici imaju mogućnost lociranja konkretnog vozila minimalno na razini stanice, dakle mogu odrediti na kojoj se stanici autobus posljednje nalazio. Budući da broj putnika može utjecati na kašnjenje prijevoza, sustav će obavijestiti korisnika o kašnjenju ukoliko je broj ukrcanih putnika, tj. kupljenih karata veći od 30. 
+Zaposlenici i putnici imaju mogućnost lociranja konkretnog vozila minimalno na razini stanice, dakle mogu odrediti na kojoj se stanici autobus posljednje nalazio. Budući da broj putnika može utjecati na kašnjenje prijevoza, sustav će obavijestiti korisnika o kašnjenju ukoliko je broj ukrcanih putnika, tj. kupljenih karata veći od 30. 
 
 ***Izvještaj informacija o voznom parku, stanicama, linijama i voznom redu** 
 
