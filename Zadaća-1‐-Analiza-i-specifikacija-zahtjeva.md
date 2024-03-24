@@ -176,7 +176,7 @@ Sustav je podložan nekim promjenama, ali one ne bi trebale kompromizirati samo 
 | **Identifikator** | **FZ-9** |
 | :--- | :--- |
 | **Zahtjev** | Sustav će omogućiti lokaciju vozila na razini stanice.  |
-| **Obrazloženje** | Korisnik odabire liniju koju želi locirati. Sistem povlači trenutno vrijeme te na temelju toga predviđa na kojoj se relaciji vozilo trenutno nalazi. Ta je funkcionalnost povezana sa brojem karata te u slučaju da je broj kupljenih karata za tu liniju veći od 30, obavještava korisnika o potencijalnom kašnjenju vozila. |
+| **Obrazloženje** | Korisnik odabire liniju koju želi locirati. Sistem povlači trenutno vrijeme te na temelju toga predviđa na kojoj se relaciji vozilo trenutno nalazi. Ta je funkcionalnost povezana sa brojem karata te u slučaju da je broj kupljenih karata za tu liniju veći od 20, obavještava korisnika o potencijalnom kašnjenju vozila. |
 |**Način provjere**| Ukoliko je za vrijeme radnog vremena poduzeća odabrana postojeća linija, ispisat će se lokacija vozila. Ukoliko autobusi više ne voze, ili je neradni dan, sustav ispisuje poruku: "Žao nam je, prijevoz trenutno nije dostupan."  |
 |**Prioritet [1-5]**| 2 |
 |**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
