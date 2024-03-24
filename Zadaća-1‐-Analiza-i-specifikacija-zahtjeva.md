@@ -275,7 +275,7 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Lociraj vozio](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/035bda6d-edac-45db-bba7-302c2e3d1016)
 
-# 5.11. Recenzije
+## 5.11. Recenzije
 
 ![Zaslon 7](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/701f940a-3d4e-4691-b0e2-74eff04abe83)
 
