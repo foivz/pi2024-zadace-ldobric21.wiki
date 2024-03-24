@@ -269,6 +269,10 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7a852594-0f92-4fb3-82fb-f082c9d7ba04)
 
+## 5.10. Lociraj vozilo 
+
+![Lociraj vozio](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/035bda6d-edac-45db-bba7-302c2e3d1016)
+
 
 
 
