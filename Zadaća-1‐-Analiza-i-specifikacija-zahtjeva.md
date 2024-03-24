@@ -277,7 +277,8 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 # 5.11. Recenzije
 
-![Recenzije](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/19816afc-03f3-48a0-b6b0-f82c6e18cb4b)
+![Zaslon 7](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/701f940a-3d4e-4691-b0e2-74eff04abe83)
+
 
 
 
