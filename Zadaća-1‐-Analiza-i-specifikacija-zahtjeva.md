@@ -166,8 +166,8 @@ Sustav je podložan nekim promjenama, ali one ne bi trebale kompromizirati samo 
 ## 3.8. Funkcionalni zahtjev 8 
 | **Identifikator** | **FZ-8** |
 | :--- | :--- |
-| **Zahtjev** | Sustav će omogućiti generiranje mjesečnog statičkog izvješća. |
-| **Obrazloženje** | Zaposlenici će za potrebe sastanaka koristiti izvješća kojima mogu pristupiti putem ove funkcionalnosti. Sustav će na tjednoj, mjesečnoj i godišnjoj razini generirati izvješća o broju kupljenih karata za svaku od linija. Potrebno je označiti željenu liniju ili više njih te vremenski raspon za koji će željeno izvješće biti generirano. Također će generirati broj kašnjenja za istu. Takvo će izvješće biti moguće ispisati ili spremiti u .pdf obliku. za daljnje korištenje. |
+| **Zahtjev** | Sustav će omogućiti generiranje tjednog i mjesečnog statičkog izvješća. |
+| **Obrazloženje** | Zaposlenici će za potrebe sastanaka koristiti izvješća kojima mogu pristupiti putem ove funkcionalnosti. Sustav će na tjednoj i mjesečnoj razini generirati izvješća o broju kupljenih karata za svaku od linija. Potrebno je označiti željenu liniju ili više njih te vremenski raspon za koji će željeno izvješće biti generirano. Također će generirati broj kašnjenja za istu. Takvo će izvješće biti moguće ispisati ili spremiti u .pdf obliku. za daljnje korištenje. |
 |**Način provjere**| Ukoliko je odabrana barem jedna autobusna linija, sustav će uspješno kreirati izvješće u obliku grafa, sa točnim numeričkim podacima.|
 |**Prioritet [1-5]**| 2 |
 |**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
