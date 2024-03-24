@@ -263,6 +263,10 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 <img width="645" alt="Screenshot 2024-03-24 at 08 21 18" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/b55f5030-7e34-49df-b0b0-a2613c3b840e">
 
+## 5.9. Izvješća 
+
+![Component 14](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/d9a6185d-6237-45ab-a9e6-ed77b949a30a)
+
 
 
 
