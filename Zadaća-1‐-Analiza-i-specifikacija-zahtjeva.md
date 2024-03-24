@@ -266,7 +266,8 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ## 5.9. Izvješća 
 
-![Component 14](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/d9a6185d-6237-45ab-a9e6-ed77b949a30a)
+![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/4650e223-0fbe-4b44-abea-04314d2c9b4d)
+
 
 ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7a852594-0f92-4fb3-82fb-f082c9d7ba04)
 
