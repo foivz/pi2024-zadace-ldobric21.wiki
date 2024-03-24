@@ -255,6 +255,9 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Vozni red](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/43976ee4-1d64-4a0e-a762-03ac3e5749ff)
 
+## 5.7. Karte 
+
+![Karte](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ac048f59-6466-44db-a254-950b2712d2bb)
 
 
 
