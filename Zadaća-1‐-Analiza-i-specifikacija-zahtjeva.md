@@ -259,7 +259,9 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Karte](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ac048f59-6466-44db-a254-950b2712d2bb)
 
+## 5.8. Pregled voznih linija 
 
+<img width="645" alt="Screenshot 2024-03-24 at 08 21 18" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/b55f5030-7e34-49df-b0b0-a2613c3b840e">
 
 
 
