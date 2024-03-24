@@ -254,7 +254,7 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ## 5.6. Evidencija voznog reda 
 
-![Vozni red](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/43976ee4-1d64-4a0e-a762-03ac3e5749ff)
+![Zaslon 5](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ce210bfe-28d9-40b5-850b-dbb351cf3eb8)
 
 ## 5.7. Karte 
 
