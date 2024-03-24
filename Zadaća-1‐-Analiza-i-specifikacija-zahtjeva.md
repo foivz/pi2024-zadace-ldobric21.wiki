@@ -273,6 +273,11 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ![Lociraj vozio](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/035bda6d-edac-45db-bba7-302c2e3d1016)
 
+# 5.11. Recenzije
+
+![Recenzije](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/19816afc-03f3-48a0-b6b0-f82c6e18cb4b)
+
+
 
 
 
