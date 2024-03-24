@@ -149,7 +149,7 @@ Sustav je podložan nekim promjenama, ali one ne bi trebale kompromizirati samo 
 | **Identifikator** | **FZ-6** |
 | :--- | :--- |
 | **Zahtjev** | Sustav će omogućiti uvid u broj kupljenih karata. |
-| **Obrazloženje** | Zaposlenici mogu u svakom trenutku u aplikaciji vidjeti broj kupljenih karata za svaku od linija toga dana. Čitač u autobusu je povezan sa aplikacijom te šalje izravno informaciju svaki put kad je karta očitana. Funkcionalnost je primarno namjenjena za tjedne, mjesečne i godišnje izvještaje kako bi se optimiziralo poslovanje, ali je važna i za obavještavanje putnika o mogućem kašnjenju vozila.|
+| **Obrazloženje** | Zaposlenici i putnici mogu u svakom trenutku u aplikaciji vidjeti broj kupljenih karata za svaku od linija toga dana. Čitač u autobusu je povezan sa aplikacijom te šalje izravno informaciju svaki put kad je karta očitana. Funkcionalnost je primarno namjenjena za tjedne, mjesečne i godišnje izvještaje kako bi se optimiziralo poslovanje, ali je važna i za obavještavanje putnika o mogućem kašnjenju vozila.|
 |**Način provjere**| Ulaskom u funkcionalnost "Karte" upisuje se linija za koju se želi saznati broj kupljenih karata. Ukoliko zaposlenik unese liniju koja nije evidentirana u sustavu, sustav izbacuje poruku: "Greška. Molimo ponovno unesite voznu liniju."  |
 |**Prioritet [1-5]**| 2 |
 |**Izvor**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
