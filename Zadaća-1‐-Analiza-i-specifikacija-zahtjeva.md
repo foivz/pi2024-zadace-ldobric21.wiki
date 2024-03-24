@@ -236,7 +236,7 @@ Na kraju će se realizirati i najmanje važna funkcionalnost, koja nije od kriti
 
 ## 5.3. Izbornik prijavljenog korisnika 
 
-![Prijavljeni korisnik](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/57c5a7a8-923e-41f7-85de-dbee2bb1a240)
+![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/119f22a7-4cbe-4cf0-97bc-6505916c0000)
 
 ## 5.3. Evidencija vozila
 
