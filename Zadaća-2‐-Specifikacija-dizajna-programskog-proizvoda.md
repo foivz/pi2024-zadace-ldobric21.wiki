@@ -18,4 +18,8 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 
 <img width="901" alt="Opis slučajeva korištenja " src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/9fd7c25c-1036-40eb-8c0c-8429b6eac0bb">
 
+# 2.2. Specifikacija slučaja korištenja _Evidentiranje vozila_ 
+
+
+
 
