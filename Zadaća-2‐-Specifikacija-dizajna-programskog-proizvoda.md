@@ -1,5 +1,5 @@
 # Specifikacija dizajna programskog proizvoda TransitX
-## 2.1. Opis slučajeva korištenja 
+# 2.1. Opis slučajeva korištenja 
 Slučajevi korištenja i njihov međusobni odnos prikazani su dijagramom slučajeva korištenja (Use case dijagramom).
 Središnji dio dolje priloženog dijagrama je sam sustav, TransitX koji je u interakciji s dvije vrste korisnika: zaposlenik poduzeća te putnik. Zaposlenici se koriste sustavom kako bi olakšali pregled i evidenciju svih podataka poduzeća te dobili uvid u izvješća o poslovanju, dok se putnici koriste sustavom kako bi na jednom mjestu i olakšano mogli saznati sve informacije o voznim linijama, redovima, kašnjenjima, te kako bi imali uvid u najefikasnije rute za njihove potrebe. 
 Kao podloga za izradu dolje priloženog dijagrama slučajeva korištenja koristit će se svi funkcionalni zahtjevi iz
