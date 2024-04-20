@@ -39,11 +39,8 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
 
-Aktivnost Evidencija vozila započinje odabirom opcije "Moji troškovi" iz glavnog izbornika, gdje se
-korisniku prikaže lista svih unesenih troškova. Nadalje, pritiskom na gumb "Izvješće", korisniku se nudi opcija
-generiranja statističkog izvješća koje se temelji na svim unesenim troškovima. S druge strane, ako korisnik odluči
-odustati usred procesa zadavanja parametara na temelju kojih bi se generirao sam izvještaj, to može učiniti
-pritiskom na "X" gore desno.
+Dijagram slijeda za aktivnost _Evidentiranje vozila_ sastoji se od pet objekta. Objekti su Zaposlenik, Sustav, Repozitorij TransitX, Vozilo i Baza podataka. Evidencija vozila započinje odabirom opcije "Evidentiraj vozilo" iz početnog izbornika. Sustav to registrira te povratno šalje obrazac za unos podataka o vozilu. Zaposlenik zatim unosi sve potrebne podatke o vozilu. Nakon što korisnik unese sve podatke i klikne na gumb "Spremi", sustav šalje zahtjev za evidenciju u Repozitorij Transitx-a. Repozitorij zatim uspostavlja vezu s bazom podataka, nakon čega se inicira čitač. Uspostavljena je veza između Repozitorija i Vozila i veza se zatvara. Sustav provjerava ispravnost podataka te javlja povratnu informaciju u obliku bool-a. Na kraju sustav omogućava spremanje podataka. 
+
 <img width="1116" alt="Dijagram slijeda za evidenciju vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5dcb9b17-4fde-4889-b0fd-cd0713be9be0">
 
 
