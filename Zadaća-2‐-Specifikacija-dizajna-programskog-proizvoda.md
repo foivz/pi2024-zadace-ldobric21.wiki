@@ -43,6 +43,12 @@ Dijagram slijeda za aktivnost _Evidentiranje vozila_ sastoji se od pet objekta. 
 
 <img width="1116" alt="Dijagram slijeda za evidenciju vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5dcb9b17-4fde-4889-b0fd-cd0713be9be0">
 
+## 2.2.4. Dijagram aktivnosti _Evidencija vozila_ 
+Dijagram aktivnosti za evidenciju vozila prikazuje aktivnosti koje su potrebne od samog početka do
+kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz kojeg odabire opciju evidencije novog vozila. Zatim mu se otvara ekran za unos novog vozila gdje redom upisuje sve tražene podatke. Najprije unosi broj vozila, zatim registracijsku oznaku, pa kapacitet vozila, te na kraju datum posljednjeg servisa vozila. Nakon ispune svih podataka, korisnik klikom na gumb "Spremi" ažurira podatke u bazu. Ukoliko podaci zbog pogrešnog unosa ( kapacitet vozila manji od 30 ili veći od 50 ili datum posljedenjeg servisa stariji od 6 mjeseci) ne mogu biti uneseni, sustav obavještava korisnika o greški te ga moli da ih ponovno unese ispravno. 
+
+
+
 
 
 
