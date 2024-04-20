@@ -40,6 +40,8 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
 
 
+<img width="1116" alt="Dijagram slijeda za evidenciju vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5dcb9b17-4fde-4889-b0fd-cd0713be9be0">
+
 
 
 
