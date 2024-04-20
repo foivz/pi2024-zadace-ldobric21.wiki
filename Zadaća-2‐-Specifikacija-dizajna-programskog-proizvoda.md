@@ -19,7 +19,17 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 <img width="901" alt="Opis slučajeva korištenja " src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/9fd7c25c-1036-40eb-8c0c-8429b6eac0bb">
 
 # 2.2. Specifikacija slučaja korištenja _Evidentiranje vozila_ 
-
-
+|**Naziv**| **Opis** |
+| :--- | :--- |
+|**Naziv**| Evidentiranje vozila u sustav  |
+|**Kratki opis** | Zaposlenici mogu, nakon prijave u sustav, unijeti svako vozilo koje se nalazi u voznom parku poduzeća. Ukoliko poduzeće nabavi novo vozilo, važno je imati mogućnost evidencije svakog takvog vozila.  |
+|**Sudionici**| Zaposlenici |
+|**Okidači**| Zaposlenik odabire opciju evidencije vozila na početnom izborniku |
+|**Preduvjet**| Zaposlenik je prijavljen u sustav sa svojim odgovarajućim korisničkim imenom i lozinkom |
+|**Stanje sustava nakon uspješnog izvršavanja:**| Vozilo čije su informacije evidentiranje uspješno je spremljeno u sustav. |
+|**Iznimke**| Unesen je kapacitet vozila manji od 30 ili veći od 50; unesen je datum posljednjeg servisa stariji od 6 mjeseci |
+|**Stanje sustava nakon iznimke**| Sustav obavještava korisnika o greški te ga moli da provjeri navedene podatke te upiše ispravne|
+|**Standardni proces**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+|**Alternativni procesi**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
 
 
