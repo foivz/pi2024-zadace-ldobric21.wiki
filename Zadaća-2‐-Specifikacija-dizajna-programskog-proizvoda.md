@@ -50,6 +50,11 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 
 <img width="1197" alt="Dijagram akcija za evidentiranje vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/28fdc5b7-d487-4b05-afbe-f12af9690f93">
 
+## 2.2.5. Dijagram klasa _Evidencija vozila_ 
+
+
+# 2.3. Specifikacija slučaja korištenja _
+
 
 
 
