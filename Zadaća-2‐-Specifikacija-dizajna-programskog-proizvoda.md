@@ -21,15 +21,15 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 # 2.2. Specifikacija slučaja korištenja _Evidentiranje vozila_ 
 |**Naziv**| **Opis** |
 | :--- | :--- |
-|**Naziv**| Evidentiranje vozila u sustav  |
+|**Naziv**| Evidentiranje vozila u sustav (FZ02) |
 |**Kratki opis** | Zaposlenici mogu, nakon prijave u sustav, unijeti svako vozilo koje se nalazi u voznom parku poduzeća. Ukoliko poduzeće nabavi novo vozilo, važno je imati mogućnost evidencije svakog takvog vozila.  |
-|**Sudionici**| Zaposlenici |
+|**Sudionici**| Zaposlenici poduzeća _Gradski prijevoz Varaždin_|
 |**Okidači**| Zaposlenik odabire opciju evidencije vozila na početnom izborniku |
 |**Preduvjet**| Zaposlenik je prijavljen u sustav sa svojim odgovarajućim korisničkim imenom i lozinkom |
-|**Stanje sustava nakon uspješnog izvršavanja:**| Vozilo čije su informacije evidentiranje uspješno je spremljeno u sustav. |
-|**Iznimke**| Unesen je kapacitet vozila manji od 30 ili veći od 50; unesen je datum posljednjeg servisa stariji od 6 mjeseci |
-|**Stanje sustava nakon iznimke**| Sustav obavještava korisnika o greški te ga moli da provjeri navedene podatke te upiše ispravne|
-|**Standardni proces**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+|**Stanje sustava nakon uspješnog izvršavanja:**| Vozilo čije su informacije evidentirane uspješno je spremljeno u sustav |
+|**Iznimke**| Iznimka 1: Unesen je kapacitet vozila manji od 30 ili veći od 50; Iznimka 2: Unesen je datum posljednjeg servisa stariji od 6 mjeseci |
+|**Stanje sustava nakon iznimke**| Sustav u slučaju unosa pogrešnog kapaciteta vozila (manjeg od 30 ili većeg od 50) obavještava korisnika o greški te ga moli da ponovno unese ispravan podatak. Sustav u slučaju unosa pogrešnog datuma posljednjeg servisa vozila (stariji od 6 mjeseci). |
+|**Standardni proces**| 1. Zaposlenik se prijavljuje u sustav svojim ispravnim podacima za prijavu. <br> 2. Zaposlenik unosi broj vozila. <br> 3. Zaposlenik unosi registraciju vozila. <br> 4. Zaposlenik unosi kapacitet vozila. <br> 5. Zaposlenik unosi datum posljednjeg servisa vozila. <br> 6. Zaposlenik sprema podatke. |
 |**Alternativni procesi**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
 
 
