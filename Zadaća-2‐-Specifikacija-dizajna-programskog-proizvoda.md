@@ -48,6 +48,9 @@ Dijagram aktivnosti za evidenciju vozila prikazuje aktivnosti koje su potrebne o
 kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz kojeg odabire opciju evidencije novog vozila. Zatim mu se otvara ekran za unos novog vozila gdje redom upisuje sve tražene podatke. Najprije unosi broj vozila, zatim registracijsku oznaku, pa kapacitet vozila, te na kraju datum posljednjeg servisa vozila. Nakon ispune svih podataka, korisnik klikom na gumb "Spremi" ažurira podatke u bazu. Ukoliko podaci zbog pogrešnog unosa ( kapacitet vozila manji od 30 ili veći od 50 ili datum posljedenjeg servisa stariji od 6 mjeseci) ne mogu biti uneseni, sustav obavještava korisnika o greški te ga moli da ih ponovno unese ispravno. 
 
 
+<img width="1197" alt="Dijagram akcija za evidentiranje vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/28fdc5b7-d487-4b05-afbe-f12af9690f93">
+
+
 
 
 
