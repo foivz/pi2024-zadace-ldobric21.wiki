@@ -23,7 +23,7 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 |**Naziv**| **Opis** |
 | :--- | :--- |
 |**Naziv**| Evidentiranje vozila u sustav (FZ02) |
-|**Kratki opis** | Zaposlenici mogu, nakon prijave u sustav, unijeti svako vozilo koje se nalazi u voznom parku poduzeća. Ukoliko poduzeće nabavi novo vozilo, važno je imati mogućnost evidencije svakog takvog vozila.  |
+|**Kratki opis** | Zaposlenici mogu unijeti svako vozilo koje se nalazi u voznom parku poduzeća. Ukoliko poduzeće nabavi novo vozilo, važno je imati mogućnost evidencije svakog takvog vozila.  |
 |**Sudionici**| Zaposlenici poduzeća _Gradski prijevoz Varaždin_|
 |**Okidači**| Zaposlenik odabire opciju evidencije vozila na početnom izborniku |
 |**Preduvjet**| Zaposlenik je prijavljen u sustav sa svojim odgovarajućim korisničkim imenom i lozinkom |
@@ -39,7 +39,11 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
 
-
+Aktivnost Evidencija vozila započinje odabirom opcije "Moji troškovi" iz glavnog izbornika, gdje se
+korisniku prikaže lista svih unesenih troškova. Nadalje, pritiskom na gumb "Izvješće", korisniku se nudi opcija
+generiranja statističkog izvješća koje se temelji na svim unesenim troškovima. S druge strane, ako korisnik odluči
+odustati usred procesa zadavanja parametara na temelju kojih bi se generirao sam izvještaj, to može učiniti
+pritiskom na "X" gore desno.
 <img width="1116" alt="Dijagram slijeda za evidenciju vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5dcb9b17-4fde-4889-b0fd-cd0713be9be0">
 
 
