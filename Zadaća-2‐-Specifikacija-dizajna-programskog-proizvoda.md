@@ -19,6 +19,7 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 <img width="901" alt="Opis slučajeva korištenja " src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/9fd7c25c-1036-40eb-8c0c-8429b6eac0bb">
 
 # 2.2. Specifikacija slučaja korištenja _Evidentiranje vozila_ 
+## 2.2.1. Detaljna specifikacija _Evidentiranje vozila_
 |**Naziv**| **Opis** |
 | :--- | :--- |
 |**Naziv**| Evidentiranje vozila u sustav (FZ02) |
@@ -30,6 +31,10 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 |**Iznimke**| Iznimka 1: Unesen je kapacitet vozila manji od 30 ili veći od 50; Iznimka 2: Unesen je datum posljednjeg servisa stariji od 6 mjeseci |
 |**Stanje sustava nakon iznimke**| Sustav u slučaju unosa pogrešnog kapaciteta vozila (manjeg od 30 ili većeg od 50) obavještava korisnika o greški te ga moli da ponovno unese ispravan podatak. Sustav u slučaju unosa pogrešnog datuma posljednjeg servisa vozila (stariji od 6 mjeseci). |
 |**Standardni proces**| 1. Zaposlenik se prijavljuje u sustav svojim ispravnim podacima za prijavu. <br> 2. Zaposlenik unosi broj vozila. <br> 3. Zaposlenik unosi registraciju vozila. <br> 4. Zaposlenik unosi kapacitet vozila. <br> 5. Zaposlenik unosi datum posljednjeg servisa vozila. <br> 6. Zaposlenik sprema podatke. |
-|**Alternativni procesi**| Dokument _Korisnički zahtjevi za sustav upravljanja gradskim prijevozom_|
+|**Alternativni procesi**| 1. Koraci 1-6 isti kao i standardni proces. <br> 7. Nije moguće spremiti vozilo jer je unesen pogrešan kapacitet vozila. <br> 8. Nije moguće spremiti vozilo jer je unesen pogrešan datum posljednjeg servisa vozila.  |
+
+## 2.2.2. Skice ekrana uključenih u _Evidentiranje vozila_ 
+
+
 
 
