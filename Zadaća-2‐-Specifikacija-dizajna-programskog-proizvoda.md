@@ -53,6 +53,9 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 <img width="1197" alt="Dijagram akcija za evidentiranje vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/28fdc5b7-d487-4b05-afbe-f12af9690f93">
 
 ## 2.2.5. Dijagram klasa _Evidencija vozila_ 
+
+Unutar dolje priloženog dijagrama klasa nalaze se 3 klase: Zaposlenik, Vozilo i Evidencija Vozila. Klasa zaposlenik ima 3 atributa i povezana je s klasom Evidencija vozila vezom agregacije. Klasa Evidencija vozila ima 3 atributa i spojena je vezom kompozicije klasom Vozilo, koja sadrži ukupno 4 atributa. 
+
 <img width="789" alt="Dijagram klasa za vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/e6285218-147d-48fb-ab0c-e4712118a62c">
 
 
