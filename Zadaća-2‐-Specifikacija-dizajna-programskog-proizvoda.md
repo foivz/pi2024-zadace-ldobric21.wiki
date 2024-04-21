@@ -90,13 +90,7 @@ Dijagram aktivnosti za generiranje izvještaja prikazuje aktivnosti koje su potr
 
 ## 2.3.5. Dijagram klasa za _Generiranje izvješća o broju kupljenih karata_
 
-Unutar dolje priloženog dijagrama klasa nalaze se 4 klase: Zaposlenik, Izvještaj, Generiranje izvještaja i Baza. Zaposlenik
- Korisnik je vezom agregacije spojen sa klasom
-SučeljeZaMojiTroškovi koja sadrži 6 atributa i 1 operaciju koja se odnosi na odabir opcije prikaza troškova unutar
-glavnog izbornika. Klase SučeljeZaMojiTroškovi i SlojZaPristupBaziPodataka povezane su vezom agregacije s
-klasom ArhivaUnesenihTroškova. Vezom kompozicije povezane su klase Trošak i ArhivaUnesenihTroškova jer
-postoji ovisnost Troška o ArhivaUnesenihTroškova.
-
+Unutar dolje priloženog dijagrama klasa nalaze se 4 klase: Zaposlenik, Izvještaj, Generiranje izvještaja i Baza. Zaposlenik je vezom agregacije spojen sa klasom Izvještaj, koja sadrži 5 atributa. Klase Izvještaj i Generiranje Izvještaja spojene su vezom kompozicije. Klase Izvještaj i Generiranje Izvještaja spojene su sa klasom Baza vezom agregacije. 
 
 <img width="689" alt="Dijagram klasa za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c1072e73-a3a8-401b-9d14-61d59871692f">
 
