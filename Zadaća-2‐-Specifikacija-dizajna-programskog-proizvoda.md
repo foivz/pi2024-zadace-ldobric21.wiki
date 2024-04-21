@@ -76,12 +76,15 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 ![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/463065ff-ffb0-43df-9448-2419def22b9a)  ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7d873062-d41a-4a82-b453-777761a68f1c)
 
 ## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata i kašnjenja_
- 
+Aktivnost  započinje pritiskom na gumb "Izvješće" na glavnom izborniku. Otvara se obrazac gdje se  korisniku nudi opcija odabira linija za koje želi generirati izvješće, te opcija odabira vremenskog perioda za koji želi generirati izvješće. Nakon što je ispunio oba pitanja, pritišće gumb "Generiraj". Tada se generira statistički izvještaj koji se temelji na svim očitanim kartama za željene linije. 
+
 <img width="1215" alt="Dijagram slijeda za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/8cd8053d-9897-4fe2-bf91-45a92b8841a8">
 
+## 2.3.4. Dijagram aktivnosti 
 
+Dijagram aktivnosti za generiranje izvještaja prikazuje aktivnosti koje su potrebne od samog početka do kraja interakcije korisnika sa sustavom. Korisniku se najprije otvara glavni izbornik, u kojem on tada odabire opciju "Izvještaj". Nakon toga sustav prikazuje obrazac koji korisnik ispunjava podacima o linijama i vremenskom periodu za koji želi dobiti izvještaj. Ukoliko su svi podaci uneseni, sustav generira izvještaj. Ukoliko nisu svi podaci uneseni, sustav traži ponovni unos podataka, te tek tada generira izvještaj. Korisniku je omogućen ispis ili spremanje dokumenta u .pdf formatu. 
 
-
+<img width="1165" alt="Dijagram aktivnosti za  Generiraj izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/29f3d460-c686-4626-87e0-2f0419dfc81b">
 
 
 
