@@ -55,12 +55,12 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 ## 2.2.5. Dijagram klasa _Evidencija vozila_ 
 
 
-# 2.3. Specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata i kašnjenja_
-## 2.3.1. Detaljna specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata i kašnjenja_
+# 2.3. Specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata_
+## 2.3.1. Detaljna specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata_
 |**Naziv**| **Opis** |
 | :--- | :--- |
-|**Naziv**| Generiranje izvješća o broju kupljenih karata i kašnjenja (FZ08) |
-|**Kratki opis** | Zaposlenici za potrebe sastanaka koriste izvješća koja im koriste za analizu i optimizaciju poslovanja poduzeća. Moguće je generirati izvješća na tjednoj i mjesečnoj razini. Izvješća prikazuju informacije o broju kupljenih karata u odabranom periodu za svaku od odabranih voznih linija te broj kašnjenja u odabranom periodu za svaku od odabranih voznih linija.    |
+|**Naziv**| Generiranje izvješća o broju kupljenih karata (FZ08) |
+|**Kratki opis** | Zaposlenici za potrebe sastanaka koriste izvješća koja im koriste za analizu i optimizaciju poslovanja poduzeća. Moguće je generirati izvješća na tjednoj i mjesečnoj razini. Izvješća prikazuju informacije o broju kupljenih karata u odabranom periodu za svaku od odabranih voznih linija.   |
 |**Sudionici**| Zaposlenici poduzeća _Gradski prijevoz Varaždin_|
 |**Okidači**| Zaposlenik odabire opciju Izvještaj u izborniku prijavljenog zaposlenika.  |
 |**Preduvjet**| Zaposlenik je prijavljen u sustav sa svojim odgovarajućim korisničkim imenom i lozinkom |
@@ -75,16 +75,22 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 ![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/1369f689-15ac-456c-b578-3116851fe5ac)  ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c831e281-abbf-479a-8ce7-0393a26aa099)  ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7323fdb8-28bf-4ac5-84a8-cf19fd9e6b4f)
 ![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/463065ff-ffb0-43df-9448-2419def22b9a)  ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7d873062-d41a-4a82-b453-777761a68f1c)
 
-## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata i kašnjenja_
+## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata_
 Aktivnost  započinje pritiskom na gumb "Izvješće" na glavnom izborniku. Otvara se obrazac gdje se  korisniku nudi opcija odabira linija za koje želi generirati izvješće, te opcija odabira vremenskog perioda za koji želi generirati izvješće. Nakon što je ispunio oba pitanja, pritišće gumb "Generiraj". Tada se generira statistički izvještaj koji se temelji na svim očitanim kartama za željene linije. 
 
 <img width="1215" alt="Dijagram slijeda za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/8cd8053d-9897-4fe2-bf91-45a92b8841a8">
 
-## 2.3.4. Dijagram aktivnosti 
+## 2.3.4. Dijagram aktivnosti _Generiranje izvješća o broju kupljenih karata_
 
 Dijagram aktivnosti za generiranje izvještaja prikazuje aktivnosti koje su potrebne od samog početka do kraja interakcije korisnika sa sustavom. Korisniku se najprije otvara glavni izbornik, u kojem on tada odabire opciju "Izvještaj". Nakon toga sustav prikazuje obrazac koji korisnik ispunjava podacima o linijama i vremenskom periodu za koji želi dobiti izvještaj. Ukoliko su svi podaci uneseni, sustav generira izvještaj. Ukoliko nisu svi podaci uneseni, sustav traži ponovni unos podataka, te tek tada generira izvještaj. Korisniku je omogućen ispis ili spremanje dokumenta u .pdf formatu. 
 
 <img width="1165" alt="Dijagram aktivnosti za  Generiraj izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/29f3d460-c686-4626-87e0-2f0419dfc81b">
+
+## 2.3.5. Dijagram klasa za _Generiranje izvješća o broju kupljenih karata_
+
+
+<img width="689" alt="Dijagram klasa za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c1072e73-a3a8-401b-9d14-61d59871692f">
+
 
 
 
