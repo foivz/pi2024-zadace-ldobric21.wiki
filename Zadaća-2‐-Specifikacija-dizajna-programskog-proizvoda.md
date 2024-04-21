@@ -77,6 +77,9 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 
 ## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata i kašnjenja_
  
+<img width="1215" alt="Dijagram slijeda za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/8cd8053d-9897-4fe2-bf91-45a92b8841a8">
+
+
 
 
 
