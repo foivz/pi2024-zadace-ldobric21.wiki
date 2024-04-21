@@ -34,8 +34,7 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 |**Alternativni procesi**| 1. Koraci 1-6 isti kao i standardni proces. <br> 7. Nije moguće spremiti vozilo jer je unesen pogrešan kapacitet vozila. <br> 8. Nije moguće spremiti vozilo jer je unesen pogrešan datum posljednjeg servisa vozila.  |
 
 ## 2.2.2. Skice ekrana uključenih u _Evidentiranje vozila_ 
-![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5ccdd17f-3657-40a0-9989-852f36b2112c) ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/fb37305d-3926-4393-8848-54f1960b3cc6) ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/93a1fee3-24e8-4fac-8ade-08f4fdebcb49) ![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/24e33f2a-d3d6-4443-84b7-b4c448283631)
-
+![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5ccdd17f-3657-40a0-9989-852f36b2112c) ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/fb37305d-3926-4393-8848-54f1960b3cc6) ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/93a1fee3-24e8-4fac-8ade-08f4fdebcb49) !
 
 
 
