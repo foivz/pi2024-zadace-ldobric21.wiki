@@ -107,6 +107,11 @@ Kompletan dijagram klasa prikazuje sve klase definirane za odabrane slučajeve k
 
 <img width="890" alt="Kompletan dijagram klasa" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/a1e0e9bc-dacc-47ed-bee8-4f8f11adf07a">
 
+# 2.5. Kompletan model podataka (ERA dijagram) 
+
+ERA dijagram sastoji se od 5 entiteta: Zaposlenik, Vozilo, Izvještaj, Linija te IzvještajLinija. Entitet Zaposlenik ima 3 atributa koji su vezani uz 2 druga entiteta. Zaposlenik je povezan s entitetom Izvještaj, koji ima 3 vlastita atributa: id, linije koje su uključene u izvještaj, vremenski raspon za koji se izrađuje izvještaj i sadrži id zaposlenika. Oni su povezani vezom 1: više, budući da jedan zaposlenik može generirati više izvješća, ali svako izvješće je generirano od strane jednog zaposlenika. Zaposlenik je također povezan s entitetom Vozilo, koji ima 4 atributa: brojVozila, koji je ujedno i primarni ključ, registracijaVozila, podatka tipa char, zatim kapacitet vozila čiji je raspon od 30 do 50 i datumPosljednjegServisa vozila koji je tipa timestamp. Također je povezan s id zaposlenika. Ta su dva entiteta povezana vezom 1:više jer jedan zaposlenik može evidentirati više vozila, ali svako vozilo je evidentirano od strane jednog zaposlenika. Entitet Linija sastoji se od 3 atributa: idLinije, koji služi kao primarni ključ, zatim naziv linije tipa char, te brojKupljenihKarata podatkovnog tipa integer, za tu konkretnu liniju. Entiteti Linija i Izvještaj povezani su zajedničkim entitetom IzvještajLinija, koji sadrži Id linije te Id Izvještaja. Jedan izvještaj sadrži podatke o broju kupljenih karata za odabrane linije i vremenski raspon.
+
+<img width="761" alt="Kompletan ERA" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/80fa9e08-482d-4b45-9a8d-5622f1e92245">
 
 
 
