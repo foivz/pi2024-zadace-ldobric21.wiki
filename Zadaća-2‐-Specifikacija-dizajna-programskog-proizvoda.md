@@ -35,7 +35,7 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 
 ## 2.2.2. Skice ekrana uključenih u _Evidentiranje vozila_ 
 ![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5ccdd17f-3657-40a0-9989-852f36b2112c) ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/fb37305d-3926-4393-8848-54f1960b3cc6) ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/93a1fee3-24e8-4fac-8ade-08f4fdebcb49) !
-
+![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/0304eef1-5fd4-4ce9-a92b-7d9d364dd475)
 
 
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
