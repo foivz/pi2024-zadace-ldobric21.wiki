@@ -97,6 +97,15 @@ Unutar dolje priloženog dijagrama klasa nalaze se 4 klase: Zaposlenik, Izvješt
 
 <img width="689" alt="Dijagram klasa za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c1072e73-a3a8-401b-9d14-61d59871692f">
 
+# 2.4. Kompletan dijagram klasa
+Kompletan dijagram klasa prikazuje sve klase definirane za odabrane slučajeve korištenja, tj. Evidentiranje vozila i Generiranje izvješća o broju kupljenih karata. 
+
+<img width="890" alt="Kompletan dijagram klasa" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/a1e0e9bc-dacc-47ed-bee8-4f8f11adf07a">
+
+
+
+
+
 
 
 
