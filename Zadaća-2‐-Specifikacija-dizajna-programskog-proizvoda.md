@@ -2,8 +2,8 @@
 # 2.1. Opis slučajeva korištenja 
 Slučajevi korištenja i njihov međusobni odnos prikazani su dijagramom slučajeva korištenja (Use case dijagramom).
 Središnji dio dolje priloženog dijagrama je sam sustav, TransitX koji je u interakciji s dvije vrste korisnika: zaposlenik poduzeća te putnik. Zaposlenici se koriste sustavom kako bi olakšali pregled i evidenciju svih podataka poduzeća te dobili uvid u izvješća o poslovanju, dok se putnici koriste sustavom kako bi na jednom mjestu i olakšano mogli saznati sve informacije o voznim linijama, redovima, kašnjenjima, te kako bi imali uvid u najefikasnije rute za njihove potrebe. 
-Kao podloga za izradu dolje priloženog dijagrama slučajeva korištenja koristit će se svi funkcionalni zahtjevi iz
-dokumenta _Analiza i specifikacija zahtjeva_ :
+Kao podloga za izradu dolje priloženog dijagrama slučajeva korištenja koristit će se svi funkcionalni zahtjevi iz dokumenta _Analiza i specifikacija zahtjeva_ :
+
 1. FZ-1 Sustav će omogućiti prijavu zaposlenika
 2. FZ-2 Sustav će omogućiti evidenciju vozila
 3. FZ-3 Sustav će omogućiti evidentiranje autobusnih stanica
@@ -20,6 +20,7 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 
 # 2.2. Specifikacija slučaja korištenja _Evidentiranje vozila_ 
 ## 2.2.1. Detaljna specifikacija _Evidentiranje vozila_
+
 |**Naziv**| **Opis** |
 | :--- | :--- |
 |**Naziv**| Evidentiranje vozila u sustav (FZ02) |
@@ -34,9 +35,9 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 |**Alternativni procesi**| 1. Koraci 1-6 isti kao i standardni proces. <br> 7. Nije moguće spremiti vozilo jer je unesen pogrešan kapacitet vozila. <br> 8. Nije moguće spremiti vozilo jer je unesen pogrešan datum posljednjeg servisa vozila.  |
 
 ## 2.2.2. Skice ekrana uključenih u _Evidentiranje vozila_ 
+
 ![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5ccdd17f-3657-40a0-9989-852f36b2112c) ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/fb37305d-3926-4393-8848-54f1960b3cc6) ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/93a1fee3-24e8-4fac-8ade-08f4fdebcb49) !
 ![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/0304eef1-5fd4-4ce9-a92b-7d9d364dd475)
-
 
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
 
@@ -45,6 +46,7 @@ Dijagram slijeda za aktivnost _Evidentiranje vozila_ sastoji se od pet objekta. 
 <img width="1116" alt="Dijagram slijeda za evidenciju vozila" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5dcb9b17-4fde-4889-b0fd-cd0713be9be0">
 
 ## 2.2.4. Dijagram aktivnosti _Evidencija vozila_ 
+
 Dijagram aktivnosti za evidenciju vozila prikazuje aktivnosti koje su potrebne od samog početka do
 kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz kojeg odabire opciju evidencije novog vozila. Zatim mu se otvara ekran za unos novog vozila gdje redom upisuje sve tražene podatke. Najprije unosi broj vozila, zatim registracijsku oznaku, pa kapacitet vozila, te na kraju datum posljednjeg servisa vozila. Nakon ispune svih podataka, korisnik klikom na gumb "Spremi" ažurira podatke u bazu. Ukoliko podaci zbog pogrešnog unosa ( kapacitet vozila manji od 30 ili veći od 50 ili datum posljedenjeg servisa stariji od 6 mjeseci) ne mogu biti uneseni, sustav obavještava korisnika o greški te ga moli da ih ponovno unese ispravno. 
 
@@ -61,6 +63,7 @@ Unutar dolje priloženog dijagrama klasa nalaze se 3 klase: Zaposlenik, Vozilo i
 
 # 2.3. Specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata_
 ## 2.3.1. Detaljna specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata_
+
 |**Naziv**| **Opis** |
 | :--- | :--- |
 |**Naziv**| Generiranje izvješća o broju kupljenih karata (FZ08) |
@@ -81,6 +84,7 @@ Unutar dolje priloženog dijagrama klasa nalaze se 3 klase: Zaposlenik, Vozilo i
 
 
 ## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata_
+
 Aktivnost  započinje pritiskom na gumb "Izvješće" na glavnom izborniku. Otvara se obrazac gdje se  korisniku nudi opcija odabira linija za koje želi generirati izvješće, te opcija odabira vremenskog perioda za koji želi generirati izvješće. Nakon što je ispunio oba pitanja, pritišće gumb "Generiraj". Tada se generira statistički izvještaj koji se temelji na svim očitanim kartama za željene linije. 
 
 <img width="1215" alt="Dijagram slijeda za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/8cd8053d-9897-4fe2-bf91-45a92b8841a8">
@@ -98,6 +102,7 @@ Unutar dolje priloženog dijagrama klasa nalaze se 4 klase: Zaposlenik, Izvješt
 <img width="689" alt="Dijagram klasa za izvještaj" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c1072e73-a3a8-401b-9d14-61d59871692f">
 
 # 2.4. Kompletan dijagram klasa
+
 Kompletan dijagram klasa prikazuje sve klase definirane za odabrane slučajeve korištenja, tj. Evidentiranje vozila i Generiranje izvješća o broju kupljenih karata. 
 
 <img width="890" alt="Kompletan dijagram klasa" src="https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/a1e0e9bc-dacc-47ed-bee8-4f8f11adf07a">
