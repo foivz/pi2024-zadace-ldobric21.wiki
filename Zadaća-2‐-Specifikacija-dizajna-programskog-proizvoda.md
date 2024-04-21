@@ -34,8 +34,10 @@ dokumenta _Analiza i specifikacija zahtjeva_ :
 |**Alternativni procesi**| 1. Koraci 1-6 isti kao i standardni proces. <br> 7. Nije moguće spremiti vozilo jer je unesen pogrešan kapacitet vozila. <br> 8. Nije moguće spremiti vozilo jer je unesen pogrešan datum posljednjeg servisa vozila.  |
 
 ## 2.2.2. Skice ekrana uključenih u _Evidentiranje vozila_ 
+![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/5ccdd17f-3657-40a0-9989-852f36b2112c) ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/fb37305d-3926-4393-8848-54f1960b3cc6) ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/93a1fee3-24e8-4fac-8ade-08f4fdebcb49) ![Zaslon 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/24e33f2a-d3d6-4443-84b7-b4c448283631)
 
-![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/ecd42fe3-d2ff-4ce8-ae21-9a31fefaadb1)   ![Prijava](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/9386b690-8b86-4014-bd35-2b0c6a7e1aa2)  ![Prijavljeni korisnik](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/00291dd7-8846-4b37-b01e-1d409011ba65)  ![Evidencija vozila](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/25642429-2d6d-4e66-bfa6-d49521eb953f)
+
+
 
 ## 2.2.3. Dijagram slijeda _Evidentiranje vozila_ 
 
@@ -54,19 +56,30 @@ kraja interakcije korisnika sa sustavom. Korisniku se otvara glavni izbornik iz 
 
 
 # 2.3. Specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata i kašnjenja_
-## 2.3.1. Detaljna specifikacija slučaja korištenja _Gener|**Naziv**| **Opis** |
+## 2.3.1. Detaljna specifikacija slučaja korištenja _Generiranje izvješća o broju kupljenih karata i kašnjenja_
+|**Naziv**| **Opis** |
 | :--- | :--- |
 |**Naziv**| Generiranje izvješća o broju kupljenih karata i kašnjenja (FZ08) |
-|**Kratki opis** | Zaposlenici mogu unijeti svako vozilo koje se nalazi u voznom parku poduzeća. Ukoliko poduzeće nabavi novo vozilo, važno je imati mogućnost evidencije svakog takvog vozila.  |
+|**Kratki opis** | Zaposlenici za potrebe sastanaka koriste izvješća koja im koriste za analizu i optimizaciju poslovanja poduzeća. Moguće je generirati izvješća na tjednoj i mjesečnoj razini. Izvješća prikazuju informacije o broju kupljenih karata u odabranom periodu za svaku od odabranih voznih linija te broj kašnjenja u odabranom periodu za svaku od odabranih voznih linija.    |
 |**Sudionici**| Zaposlenici poduzeća _Gradski prijevoz Varaždin_|
-|**Okidači**| Zaposlenik odabire opciju  |
+|**Okidači**| Zaposlenik odabire opciju Izvještaj u izborniku prijavljenog zaposlenika.  |
 |**Preduvjet**| Zaposlenik je prijavljen u sustav sa svojim odgovarajućim korisničkim imenom i lozinkom |
-|**Stanje sustava nakon uspješnog izvršavanja:**| Vozilo čije su informacije evidentirane uspješno je spremljeno u sustav |
-|**Iznimke**| Iznimka 1: Unesen je kapacitet vozila manji od 30 ili veći od 50; Iznimka 2: Unesen je datum posljednjeg servisa stariji od 6 mjeseci |
-|**Stanje sustava nakon iznimke**| Sustav u slučaju unosa pogrešnog kapaciteta vozila (manjeg od 30 ili većeg od 50) obavještava korisnika o greški te ga moli da ponovno unese ispravan podatak. Sustav u slučaju unosa pogrešnog datuma posljednjeg servisa vozila (stariji od 6 mjeseci). |
-|**Standardni proces**| 1. Zaposlenik se prijavljuje u sustav svojim ispravnim podacima za prijavu. <br> 2. Zaposlenik unosi broj vozila. <br> 3. Zaposlenik unosi registraciju vozila. <br> 4. Zaposlenik unosi kapacitet vozila. <br> 5. Zaposlenik unosi datum posljednjeg servisa vozila. <br> 6. Zaposlenik sprema podatke. |
-|**Alternativni procesi**| 1. Koraci 1-6 isti kao i standardni proces. <br> 7. Nije moguće spremiti vozilo jer je unesen pogrešan kapacitet vozila. <br> 8. Nije moguće spremiti vozilo jer je unesen pogrešan datum posljednjeg servisa vozila.  |
-iranje izvješća o broju kupljenih karata i kašnjenja_
+|**Stanje sustava nakon uspješnog izvršavanja:**| Generiran je izvještaj za linije koje su odabrane za vremenski period koji je odabran. |
+|**Iznimke**| Nije odabrana ni jedna vozna linija, ili je odabrana vozna linija koja više ne postoji. |
+|**Stanje sustava nakon iznimke**| Sustav u slučaju odabira vremenskog perioda, ali nepostojeće ili nijedne vozne linije neće generirati izvješće. |
+|**Standardni proces**| 1. Zaposlenik se prijavljuje u sustav svojim ispravnim podacima za prijavu. <br> 2. Zaposlenik odabire voznu liniju ili njih više za koje želi dobiti izvješće. <br> 3. Zaposlenik odabire vremenski period za koji želi generirati izvješće. <br> 4. Zaposleniku se prikazuje izvješće. <br> 5. Zaposlenik odabire želi li izvješće ispisati ili spremiti u obliku .pdf dokumenta. |
+|**Alternativni procesi**| 1. Koraci 1.5. isti kao i standardni proces. <br> 6. Nije moguće generirati izvješće jer nije izabrana niti jedna vozna linija. <br> 7. Nije moguće generirati izvješće jer je izabrana nepostojeća vozna linija. |
+
+## 2.3.2. Skice ekrana uključenih u _Generiranje izvješća o broju kupljenih karata i kašnjenja_
+
+![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/1369f689-15ac-456c-b578-3116851fe5ac)  ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c831e281-abbf-479a-8ce7-0393a26aa099)  ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7323fdb8-28bf-4ac5-84a8-cf19fd9e6b4f)
+![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/463065ff-ffb0-43df-9448-2419def22b9a)  ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7d873062-d41a-4a82-b453-777761a68f1c)
+
+## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata i kašnjenja_
+ 
+
+
+
 
 
 
