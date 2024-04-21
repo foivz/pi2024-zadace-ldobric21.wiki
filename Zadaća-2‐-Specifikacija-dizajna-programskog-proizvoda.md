@@ -77,7 +77,8 @@ Unutar dolje priloženog dijagrama klasa nalaze se 3 klase: Zaposlenik, Vozilo i
 ## 2.3.2. Skice ekrana uključenih u _Generiranje izvješća o broju kupljenih karata i kašnjenja_
 
 ![Početni izbornik 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/1369f689-15ac-456c-b578-3116851fe5ac)  ![Zaslon1](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/c831e281-abbf-479a-8ce7-0393a26aa099)  ![Frame 2](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7323fdb8-28bf-4ac5-84a8-cf19fd9e6b4f)
-![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/463065ff-ffb0-43df-9448-2419def22b9a)  ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/7d873062-d41a-4a82-b453-777761a68f1c)
+![Zaslon 6](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/463065ff-ffb0-43df-9448-2419def22b9a) ![Izvješće](https://github.com/foivz/pi2024-zadace-ldobric21/assets/162701728/d71a7a87-aff7-44a1-aa24-620b9003d91f)
+
 
 ## 2.3.3. Dijagram slijeda _Generiranje izvješća o broju kupljenih karata_
 Aktivnost  započinje pritiskom na gumb "Izvješće" na glavnom izborniku. Otvara se obrazac gdje se  korisniku nudi opcija odabira linija za koje želi generirati izvješće, te opcija odabira vremenskog perioda za koji želi generirati izvješće. Nakon što je ispunio oba pitanja, pritišće gumb "Generiraj". Tada se generira statistički izvještaj koji se temelji na svim očitanim kartama za željene linije. 
